@@ -1,0 +1,8 @@
+/mnt/e/data_usu/MTData/Inoue_Takakura/EDI&TXT/2022年北大AMT＆BBMT/A20-622a.edi
+/mnt/e/data_usu/MTData/Inoue_Takakura/EDI&TXT/2022年火山PJ/R4U150.edi
+/mnt/e/data_usu/MTData/Inoue_Takakura/EDI&TXT/2021年北大AMT/E10-830a.edi
+/mnt/e/data_usu/MTData/Inoue_Takakura/EDI&TXT/2006年MT(高倉さんから)/usu/usu-104s.edi
+/mnt/e/data_usu/MTData/Inoue_Takakura/EDI&TXT/2021年北大AMT/D30-B11a.edi
+/mnt/e/data_usu/MTData/Inoue_Takakura/EDI&TXT/2021年北大AMT/B40-927a.edi
+/mnt/e/data_usu/MTData/Inoue_Takakura/EDI&TXT/2021年北大AMT/E10-830a.edi
+/mnt/e/data_usu/MTData/Inoue_Takakura/EDI&TXT/2021年北大AMT/R10-616a.edi
